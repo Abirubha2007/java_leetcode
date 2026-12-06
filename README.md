@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Abirubha2007/java_leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Abirubha2007/java_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Abirubha2007/java_leetcode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Abirubha2007/java_leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Abirubha2007/java_leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Abirubha2007/java_leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Abirubha2007/java_leetcode/tree/master/0053-maximum-subarray) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Abirubha2007/java_leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Abirubha2007/java_leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Abirubha2007/java_leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Abirubha2007/java_leetcode/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Abirubha2007/java_leetcode/tree/master/0179-largest-number) |
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Abirubha2007/java_leetcode/tree/master/0191-number-of-1-bits) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Abirubha2007/java_leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
