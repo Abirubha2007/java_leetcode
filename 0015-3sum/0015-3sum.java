@@ -1,39 +1,53 @@
+
+import java.util.*;
+
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        int n = nums.length;
+
+        List<List<Integer>> result = new ArrayList<>();
+
         Arrays.sort(nums);
 
-        List<List<Integer>> ans = new ArrayList<>();
+        for (int i = 0; i < nums.length - 2; i++) {
 
-        for(int i = 0; i < n - 2; i++){
-            if(i > 0 && nums[i] == nums[i - 1]) continue;
+            if (i > 0 && nums[i] == nums[i - 1]) {
+                continue;
+            }
 
-            int j = i + 1;
-            int k = n - 1;
+            int left = i + 1;
+            int right = nums.length - 1;
 
-            while(j < k){
-                int sum = nums[i] + nums[j] + nums[k];
+            while (left < right) {
 
-                if(sum > 0){
-                    k--;
-                }
-                else if(sum < 0){
-                    j++;
-                }
-                else {
-                    ans.add(Arrays.asList(nums[i], nums[j], nums[k]));
-                    j++;
-                    k--;
+                int sum = nums[i] + nums[left] + nums[right];
 
-                    while(j < k && nums[j] == nums[j - 1]){
-                        j++;
+                if (sum == 0) {
+
+                    result.add(Arrays.asList(
+                        nums[i], nums[left], nums[right]
+                    ));
+
+                    left++;
+                    right--;
+
+                    while (left < right &&
+                           nums[left] == nums[left - 1]) {
+                        left++;
                     }
-                    while(j < k && nums[k] == nums[k + 1]){
-                        k--;
+
+                    while (left < right &&
+                           nums[right] == nums[right + 1]) {
+                        right--;
                     }
+
+                } else if (sum < 0) {
+                    left++;
+                } else {
+                    right--;
                 }
             }
         }
-        return ans;
+
+        return result;
     }
 }
