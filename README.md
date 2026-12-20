@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Abirubha2007/java_leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Abirubha2007/java_leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abirubha2007/java_leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0119-pascals-triangle-ii](https://github.com/Abirubha2007/java_leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Abirubha2007/java_leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Abirubha2007/java_leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Abirubha2007/java_leetcode/tree/master/0179-largest-number) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Abirubha2007/java_leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Abirubha2007/java_leetcode/tree/master/0070-climbing-stairs) |
+| [0119-pascals-triangle-ii](https://github.com/Abirubha2007/java_leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Abirubha2007/java_leetcode/tree/master/0152-maximum-product-subarray) |
 ## Recursion
 |  |
